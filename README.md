@@ -1,3 +1,4 @@
+
 # HR Employee Attrition Analysis (SQL + Power BI)
 
 ## Goal
@@ -18,7 +19,7 @@ SQL (SQLite), Python (pandas) in Jupyter Notebook, Power BI
 4. Built an interactive dashboard in Power BI
 
 ## Dashboard
-![HR Attrition Dashboard](images/Screenshot 2026-12-08 141741.png)
+![HR Attrition Dashboard](images/dashboard.png)
 
 ## Key Findings
 - Overall attrition rate is 16.1% (237 of 1,470 employees).
@@ -33,4 +34,4 @@ Note: These are patterns in a sample dataset. They show association, not proof o
 ## Files
 - `HR_Attrition_SQL_Analysis.ipynb`: SQL queries and results
 - `HR_Attrition_Dashboard.pbix`: Power BI dashboard file
-- `images/Screenshot 2026-12-08 141741.png`: dashboard screenshot
+- `images/dashboard.png`: dashboard screenshot
